@@ -1,14 +1,31 @@
-<div align="center">
+# Rust для своих — курс под Rust 1.100.1
 
-<h1 align="center">
-  <span style="background: linear-gradient(to right, #ff00cc, #3333ff, #00ccff); -webkit-background-clip: text; background-clip: text; color: transparent; display: inline-block;">
-    milsidie
-  </span>
-</h1>
-</div>
+Восемь частей, от первой программы до собственного API-клиента. Все примеры проверены на Rust 1.100.1 (редакция 2024), с актуальными версиями крейтов на декабрь 2026 года.
 
-<p align="center" style="margin: 20px 0;">
-  <a href="https://www.rust-lang.org/"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Rust/rust3.svg" /></a>
-  <a href="https://git-scm.com/"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git3.svg" /></a>
-  <a href="https://www.archlinux.org"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Arch/arch3.svg" /></a>
-</p>
+## Содержание
+
+1. [Старт: установка, Cargo, переменные, типы](/broken/pages/a2adedbe8f999ee55434f888e80958c289b070c2) — главы 1–6
+2. [Функции, условия, циклы, первые ошибки](/broken/pages/38a9e1d0549314309877afd888102012e7f11c33) — главы 7–12
+3. [Владение и заимствование](/broken/pages/a2403096e5ff13ecf472cf972e045049a54c1aca) — главы 13–16
+4. [Свои типы и ошибки](/broken/pages/f5f1de3e693ab79668715b089cf675fe2de32b64) — главы 17–22
+5. [Коллекции и строки](/broken/pages/1f8e17554ad0df20c8aa80e4f468b0c95671a575) — главы 23–27
+6. [Дженерики, трейты, замыкания](/broken/pages/2a9b83cf70392206c19224c49efa88a745850b18) — главы 28–33
+7. [Проект, тесты, потоки](/broken/pages/85ba591735b70c141e75be974d3b61b366fe886b) — главы 34–39
+8. [JSON, сеть, API-клиент](/broken/pages/9a5966034f0ee239873a1d004623b4161d9ca714) — главы 40–47
+
+## Как учиться
+
+* Читай по порядку: каждая часть опирается на предыдущую.
+* Запускай каждый пример через `cargo run` или `cargo check`.
+* Задачи с решениями сначала решай сам — так материал запоминается лучше.
+* Держи под рукой `rustc --explain E0384` и `cargo clippy`.
+
+## Версии
+
+```
+rustc 1.100.1 (20ddd0171 2026-11-25)
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+edition = "2024"
+```
+
+Обновление: `rustup update stable`.
