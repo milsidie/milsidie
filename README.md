@@ -12,5 +12,3 @@
   <a href="https://git-scm.com/"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git3.svg" /></a>
   <a href="https://www.archlinux.org"><img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Arch/arch3.svg" /></a>
 </p>
-
-<hr style="border: 0; height: 1px; background: #333; background-image: linear-gradient(to right, #ccc, #333, #ccc); margin: 20px 0;">
